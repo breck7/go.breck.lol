@@ -1,0 +1,15 @@
+// Aloha humans!
+// This is my link shortener powered by git and scroll
+// A hui hou!
+// Breck
+
+buildHtml
+permalink index.html
+
+container
+
+My link shortener powered by git and scroll.
+
+printRelated link
+
+Source code: https://github.com/breck7/go.breck.lol

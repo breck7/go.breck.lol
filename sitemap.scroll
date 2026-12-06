@@ -1,0 +1,3 @@
+buildTxt sitemap.txt
+baseUrl https://go.breck.lol
+printSiteMap
